@@ -34,4 +34,4 @@ The tasks are deliberately connected:
 
  Mayssa Saidi 
 
-For : Product Management assignment — November 2026
+For : Product Management assignment — DEC1-DEC30 2026
